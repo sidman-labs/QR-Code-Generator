@@ -9,6 +9,7 @@ A modern, responsive PHP QR code generator for creating, customizing, previewing
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-create--qrcode.rf.gd-2ea44f?style=for-the-badge)](https://create-qrcode.rf.gd/)
 [![GitHub Stars](https://img.shields.io/github/stars/sidman-labs/QR-Code-Generator?style=for-the-badge)](https://github.com/sidman-labs/QR-Code-Generator/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/sidman-labs/QR-Code-Generator?style=for-the-badge)](https://github.com/sidman-labs/QR-Code-Generator/forks)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
 [**Live Demo**](https://create-qrcode.rf.gd/) · [**Report a Bug**](https://github.com/sidman-labs/QR-Code-Generator/issues) · [**Request a Feature**](https://github.com/sidman-labs/QR-Code-Generator/issues)
 
@@ -276,7 +277,7 @@ Before pushing:
 
 ## License
 
-Add an appropriate license before publishing this project publicly. For example, MIT, Apache-2.0, or GPL-3.0.
+This project is licensed under the [MIT License](LICENSE).
 
 ## Author
 
