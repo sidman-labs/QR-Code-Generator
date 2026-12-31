@@ -1,0 +1,51 @@
+:root {
+    --admin-primary: #5D5CDE;
+    --admin-primary-dark: #4A49B8;
+    --admin-sidebar: #111827;
+    --admin-sidebar-2: #1f2937;
+    --admin-bg: #f3f6fb;
+    --admin-card: #ffffff;
+    --admin-text: #1e293b;
+    --admin-muted: #64748b;
+    --admin-line: #e5eaf2;
+}
+body.admin-shell-active { min-height:100vh; padding-left:248px; background:var(--admin-bg)!important; color:var(--admin-text); }
+.admin-shell-sidebar { position:fixed; inset:0 auto 0 0; z-index:1000; width:248px; display:flex; flex-direction:column; background:linear-gradient(180deg,var(--admin-sidebar),var(--admin-sidebar-2)); color:#fff; box-shadow:8px 0 28px rgba(15,23,42,.14); }
+.admin-shell-brand { min-height:76px; display:flex; align-items:center; gap:12px; padding:16px 18px; border-bottom:1px solid rgba(255,255,255,.09); }
+.admin-shell-brand-icon { width:42px; height:42px; flex:0 0 42px; display:inline-flex; align-items:center; justify-content:center; border-radius:12px; background:linear-gradient(135deg,#6d6cf7,#4f46e5); box-shadow:0 8px 20px rgba(79,70,229,.28); }
+.admin-shell-brand strong { display:block; font-size:14px; line-height:1.25; }
+.admin-shell-brand small { display:block; margin-top:3px; color:#94a3b8; font-size:11px; }
+.admin-shell-nav { flex:1; overflow-y:auto; padding:14px 10px; }
+.admin-shell-label { padding:8px 12px 6px; color:#64748b; font-size:10px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+.admin-shell-link { min-height:44px; display:flex; align-items:center; gap:11px; margin:3px 0; padding:10px 12px; border-left:3px solid transparent; border-radius:8px; color:#cbd5e1; text-decoration:none; font-size:13px; font-weight:600; transition:.18s ease; }
+.admin-shell-link i { width:20px; text-align:center; }
+.admin-shell-link:hover { background:rgba(255,255,255,.08); color:#fff; }
+.admin-shell-link.active { border-left-color:#818cf8; background:linear-gradient(90deg,rgba(99,102,241,.28),rgba(99,102,241,.08)); color:#fff; }
+.admin-shell-user { padding:14px 18px; border-top:1px solid rgba(255,255,255,.09); color:#94a3b8; font-size:12px; }
+.admin-shell-user strong { display:block; margin:3px 0 8px; color:#fff; }
+.admin-shell-user a { color:#fca5a5; font-weight:700; text-decoration:none; }
+.admin-shell-topbar { position:fixed; z-index:900; top:0; right:0; left:248px; height:76px; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:0 28px; border-bottom:1px solid var(--admin-line); background:rgba(255,255,255,.96); box-shadow:0 3px 16px rgba(15,23,42,.04); backdrop-filter:blur(12px); }
+.admin-shell-topbar-title { color:var(--admin-text); font-size:19px; font-weight:800; }
+.admin-shell-topbar-actions { display:flex; align-items:center; gap:10px; }
+.admin-shell-view-site,.admin-shell-menu-button { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:40px; padding:9px 12px; border:1px solid var(--admin-line); border-radius:9px; background:#fff; color:#475569; text-decoration:none; font-size:13px; font-weight:700; }
+.admin-shell-menu-button { display:none; border:0; background:var(--admin-primary); color:#fff; }
+.admin-shell-content { min-height:calc(100vh - 76px); margin-top:76px; }
+.admin-shell-content .container,.admin-shell-content .shell { max-width:1180px; margin:0 auto; }
+.admin-shell-content .admin-header { display:none!important; }
+body.admin-shell-active .topbar { display:none!important; }
+.admin-shell-footer { margin:32px 28px 20px; padding:18px 20px; border:1px solid var(--admin-line); border-radius:12px; background:#fff; color:var(--admin-muted); text-align:center; font-size:12px; }
+.admin-shell-footer strong { color:var(--admin-primary); }
+.admin-shell-overlay { display:none; }
+@media (max-width:768px) {
+    body.admin-shell-active { padding-left:0; padding-top:64px; }
+    .admin-shell-topbar { left:0; height:64px; padding:0 14px; }
+    .admin-shell-menu-button { display:inline-flex; }
+    .admin-shell-topbar-title { font-size:15px; }
+    .admin-shell-view-site { display:none; }
+    .admin-shell-sidebar { transform:translateX(-105%); transition:transform .24s ease; }
+    .admin-shell-sidebar.open { transform:translateX(0); }
+    .admin-shell-overlay { position:fixed; z-index:999; inset:0; display:block; background:rgba(15,23,42,.52); opacity:0; visibility:hidden; transition:.2s ease; }
+    .admin-shell-overlay.open { opacity:1; visibility:visible; }
+    .admin-shell-content { min-height:calc(100vh - 64px); margin-top:64px; }
+    .admin-shell-footer { margin:24px 12px 14px; }
+}
