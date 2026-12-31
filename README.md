@@ -1,8 +1,20 @@
+<div align="center">
+
 # Professional QR Code Generator
 
 A modern, responsive PHP QR code generator for creating, customizing, previewing, downloading, and tracking high-quality QR codes.
 
-![QR Code Generator Homepage](assets/screenshots/homepage.png)
+[![PHP](https://img.shields.io/badge/PHP-8.0%2B-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
+[![MySQL](https://img.shields.io/badge/MySQL%20%2F%20MariaDB-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-create--qrcode.rf.gd-2ea44f?style=for-the-badge)](https://create-qrcode.rf.gd/)
+[![GitHub Stars](https://img.shields.io/github/stars/sidman-labs/QR-Code-Generator?style=for-the-badge)](https://github.com/sidman-labs/QR-Code-Generator/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/sidman-labs/QR-Code-Generator?style=for-the-badge)](https://github.com/sidman-labs/QR-Code-Generator/forks)
+
+[**Live Demo**](https://create-qrcode.rf.gd/) · [**Report a Bug**](https://github.com/sidman-labs/QR-Code-Generator/issues) · [**Request a Feature**](https://github.com/sidman-labs/QR-Code-Generator/issues)
+
+![QR Code Generator](assets/screenshots/screenshot.png)
+
+</div>
 
 ## Features
 
